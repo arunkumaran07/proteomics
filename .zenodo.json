@@ -6,7 +6,7 @@
   "license": "Apache-2.0",
   "keywords": ["proteomics", "mass spectrometry", "differential abundance", "limma", "R"],
   "related_identifiers": [
-    {"identifier": "https://github.com/arunkumaran07/SPARC_proteomics", "relation": "isSupplementTo", "scheme": "url"},
+    {"identifier": "https://github.com/arunkumaran07/proteomics", "relation": "isSupplementTo", "scheme": "url"},
     {"identifier": "10.1038/s41597-022-01216-6", "relation": "references", "scheme": "doi"}
   ]
 }

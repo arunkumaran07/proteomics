@@ -15,7 +15,7 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.23603768
     description: Zenodo concept DOI (all versions)
-repository-code: https://github.com/arunkumaran07/SPARC_proteomics
+repository-code: https://github.com/arunkumaran07/proteomics
 keywords:
   - proteomics
   - mass spectrometry

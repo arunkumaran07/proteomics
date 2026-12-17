@@ -4,8 +4,7 @@
 #' absent from the other: it has no fold change and is gated out (or, if
 #' imputed, gets an arbitrary one). This function tests the detection pattern
 #' itself, on the matrix **before** valid-value filtering, using Fisher's exact
-#' test on detected/not-detected counts per group (ported from the SPARC v1.44
-#' pipeline).
+#' test on detected/not-detected counts per group.
 #'
 #' With small groups Fisher's test cannot reach significance: with 3 vs 3,
 #' the most extreme pattern (3/3 vs 0/3) gives p = 0.1. The function therefore

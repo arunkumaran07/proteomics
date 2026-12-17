@@ -17,8 +17,8 @@
   test of whether a change exceeds the fold-change threshold, with FDR control for that
   hypothesis. Much stricter than the default p + 1.5-fold cutoff (benchmark: 0 false
   discoveries, 35% of true changes found with mode normalization).
-* **Presence/absence testing** (`detection` section, `run_detection()`), ported from the
-  SPARC v1.44 pipeline: Fisher's exact test on detection counts, run before valid-value
+* **Presence/absence testing** (`detection` section, `run_detection()`):
+  Fisher's exact test on detection counts, run before valid-value
   filtering, plus a descriptive on/off list for small groups where Fisher's test cannot
   reach significance. Results in `Detection_<comparison>.csv`.
 

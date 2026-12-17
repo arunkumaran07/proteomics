@@ -36,8 +36,7 @@ Abundance tests cannot use a protein that is detected in one group and
 absent from the other: it has no fold change and is gated out (or, if
 imputed, gets an arbitrary one). This function tests the detection pattern
 itself, on the matrix \strong{before} valid-value filtering, using Fisher's exact
-test on detected/not-detected counts per group (ported from the SPARC v1.44
-pipeline).
+test on detected/not-detected counts per group.
 }
 \details{
 With small groups Fisher's test cannot reach significance: with 3 vs 3,
