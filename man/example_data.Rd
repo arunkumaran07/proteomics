@@ -4,7 +4,7 @@
 \alias{example_data}
 \title{Example datasets shipped with the package}
 \usage{
-example_data(name = c("diann", "annotated"), dir = "sparc_example")
+example_data(name = c("diann", "annotated"), dir = "example_project")
 }
 \arguments{
 \item{name}{\code{"diann"} or \code{"annotated"}.}

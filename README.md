@@ -1,4 +1,4 @@
-# sparcproteomics
+# proteomicsflow
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23603768.svg)](https://doi.org/10.5281/zenodo.23603768)
 [![R-CMD-check](https://github.com/arunkumaran07/proteomics/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/arunkumaran07/proteomics/actions/workflows/R-CMD-check.yaml)
@@ -15,7 +15,7 @@ Reactome enrichment and, optionally, an AI-written interpretation.
 mixture, 3 vs 3): with default settings it finds 84% of the true changes with 0.4%
 false discoveries. See [benchmark/RESULTS.md](benchmark/RESULTS.md).
 
-> Status: early development (0.2.0). See [NEWS.md](NEWS.md) for changes.
+> Status: early development (0.3.0). See [NEWS.md](NEWS.md) for changes.
 
 ## What you can choose
 
@@ -49,10 +49,10 @@ install.packages(c("ggplot2", "readxl", "httr2"))
 ## Quick start
 
 ```r
-library(sparcproteomics)
+library(proteomicsflow)
 
-# 1. try the bundled example (copied to ./sparc_example, results in ./sparc_example/results)
-cfg <- example_data("diann", "sparc_example")
+# 1. try the bundled example (copied to ./example_project, results in ./example_project/results)
+cfg <- example_data("diann", "example_project")
 res <- run_pipeline(cfg)
 res$de$summary
 
@@ -64,7 +64,7 @@ create_config("my_study.yml")
 run_pipeline("my_study.yml")
 
 # ... or copy and edit the annotated template
-file.copy(system.file("extdata", "example_config.yml", package = "sparcproteomics"), "my_study.yml")
+file.copy(system.file("extdata", "example_config.yml", package = "proteomicsflow"), "my_study.yml")
 ```
 
 The sample sheet is a CSV with one row per sample: a sample-ID column matching
@@ -154,11 +154,11 @@ arunkumaran07. The benchmark data and one test fixture are derived from ProteoBe
 
 ## Citation
 
-If you use sparcproteomics, please cite the version you used. Each release is archived
+If you use proteomicsflow, please cite the version you used. Each release is archived
 on Zenodo with its own DOI:
 
-- **v0.2.0:** arunkumaran07 (2026). *sparcproteomics: engine-agnostic downstream
-  analysis of quantitative proteomics data* (v0.2.0). Zenodo.
+- **v0.2.0** (released under an earlier package name): arunkumaran07 (2026).
+  *Engine-agnostic downstream analysis of quantitative proteomics data* (v0.2.0). Zenodo.
   https://doi.org/10.5281/zenodo.23603769
 - **All versions** (always resolves to the latest):
   https://doi.org/10.5281/zenodo.23603768

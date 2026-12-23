@@ -29,9 +29,9 @@
 #' res <- run_pipeline(cfg)
 #' res$de$summary
 #' }
-example_data <- function(name = c("diann", "annotated"), dir = "sparc_example") {
+example_data <- function(name = c("diann", "annotated"), dir = "example_project") {
   name <- match.arg(name)
-  src <- system.file("extdata", paste0("example_", name), package = "sparcproteomics")
+  src <- system.file("extdata", paste0("example_", name), package = "proteomicsflow")
   if (!nzchar(src)) stop("Example data not found; reinstall the package.", call. = FALSE)
   dir.create(dir, recursive = TRUE, showWarnings = FALSE)
   ok <- file.copy(list.files(src, full.names = TRUE), dir, overwrite = TRUE)

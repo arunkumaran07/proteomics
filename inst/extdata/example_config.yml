@@ -1,4 +1,4 @@
-# sparcproteomics analysis configuration
+# proteomicsflow analysis configuration
 # Only values that differ from the defaults are needed; everything is shown
 # here for reference. Relative paths are resolved from this file's folder.
 

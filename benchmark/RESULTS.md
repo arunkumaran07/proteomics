@@ -1,6 +1,6 @@
 # Benchmark results
 
-Generated 2026-10-23 with sparcproteomics 0.2.0. Rerun with `Rscript benchmark/run_benchmark.R`.
+Generated 2026-10-23 with proteomicsflow 0.2.0. Rerun with `Rscript benchmark/run_benchmark.R`.
 
 **Dataset:** PXD028735 (Van Puyvelde et al. 2022), Q Exactive HF-X DDA, condition A vs B,
 3 replicates each; precursor-level quantification from ProteoBench (WOMBAT-P).

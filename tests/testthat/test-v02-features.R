@@ -47,9 +47,9 @@ test_that("mode normalization is unbiased when many proteins change one way", {
 })
 
 test_that("the centering check warns about an off-centre log2FC distribution", {
-  set.seed(8); sparcproteomics:::log_reset()
+  set.seed(8); proteomicsflow:::log_reset()
   de <- list(tables = list(A_vs_B = data.frame(logFC = c(rnorm(500, -0.3, 0.1), rnorm(100, 2, 0.2)))))
-  sparcproteomics:::.check_centering(de, "median")
+  proteomicsflow:::.check_centering(de, "median")
   expect_true(any(grepl("most common log2FC is -0\\.[23]", get_run_log())))
 })
 
@@ -141,8 +141,8 @@ test_that("top3 is NA where none of its three chosen precursors was seen", {
 })
 
 test_that("centering check ignores comparisons with no tested proteins", {
-  sparcproteomics:::log_reset()
+  proteomicsflow:::log_reset()
   de <- list(tables = list(A_vs_B = data.frame(logFC = rep(NA_real_, 5))))
-  expect_silent(sparcproteomics:::.check_centering(de, "median"))
+  expect_silent(proteomicsflow:::.check_centering(de, "median"))
   expect_false(any(grepl("NA in NA", get_run_log())))
 })
