@@ -1,3 +1,3 @@
 library(testthat)
-library(sparcproteomics)
-test_check("sparcproteomics")
+library(proteomicsflow)
+test_check("proteomicsflow")

@@ -27,7 +27,7 @@ run_pipeline <- function(config, verbose = TRUE) {
   out <- cfg$output$dir
   dir.create(out, recursive = TRUE, showWarnings = FALSE)
   if (file.access(out, 2) != 0) stop("Output folder is not writable: ", out, call. = FALSE)
-  log_msg("sparcproteomics ", utils::packageVersion("sparcproteomics"), " | ",
+  log_msg("proteomicsflow ", utils::packageVersion("proteomicsflow"), " | ",
           cfg$study$title, " | species: ", cfg$study$species)
 
   se <- build_dataset(cfg)

@@ -43,7 +43,7 @@ test_that("AI prompt carries a null-result guard and no raw data", {
   d <- withr_tempdir()
   cfg <- read_config(simulate_dataset(d, frac_de = 0, n_proteins = 300))
   res <- run_pipeline(cfg, verbose = FALSE)
-  p <- sparcproteomics:::.ai_prompts(res$de, res$se, cfg, NULL, 10)
+  p <- proteomicsflow:::.ai_prompts(res$de, res$se, cfg, NULL, 10)
   expect_match(p$user, "null result")
   expect_false(grepl("S01", p$user))   # sample-level values are never sent
 })

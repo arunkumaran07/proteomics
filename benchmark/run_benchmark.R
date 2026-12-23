@@ -1,4 +1,4 @@
-# Benchmark sparcproteomics on a mixed-species dataset with known ratios.
+# Benchmark proteomicsflow on a mixed-species dataset with known ratios.
 #
 # Data: PXD028735 (Van Puyvelde et al., Sci Data 9:126, 2022), Q Exactive HF-X
 # DDA, condition A vs B, 3 replicates each, quantified at precursor level by
@@ -10,7 +10,7 @@
 #   Rscript benchmark/run_benchmark.R --check  # also fail if the default
 #                                              # settings fall below thresholds
 
-suppressPackageStartupMessages(library(sparcproteomics))
+suppressPackageStartupMessages(library(proteomicsflow))
 check <- "--check" %in% commandArgs(trailingOnly = TRUE)
 expected <- c(HUMAN = 0, YEAST = 1, ECOLI = -2)
 data_file <- "benchmark/data/pxd028735_qehfx_dda_precursors.tsv.gz"
@@ -179,8 +179,8 @@ t2 <- t2[order(match(t2$summarization, c("median_polish", "maxlfq", "top3", "sum
 md <- c(
   "# Benchmark results",
   "",
-  sprintf("Generated %s with sparcproteomics %s. Rerun with `Rscript benchmark/run_benchmark.R`.",
-          format(Sys.Date()), utils::packageVersion("sparcproteomics")),
+  sprintf("Generated %s with proteomicsflow %s. Rerun with `Rscript benchmark/run_benchmark.R`.",
+          format(Sys.Date()), utils::packageVersion("proteomicsflow")),
   "",
   "**Dataset:** PXD028735 (Van Puyvelde et al. 2022), Q Exactive HF-X DDA, condition A vs B,",
   "3 replicates each; precursor-level quantification from ProteoBench (WOMBAT-P).",

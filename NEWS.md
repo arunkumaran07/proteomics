@@ -1,4 +1,11 @@
-# sparcproteomics 0.2.0
+# proteomicsflow 0.3.0
+
+* The package has a new name, `proteomicsflow`. Functions, options and results are unchanged.
+  Install it again with `remotes::install_github("arunkumaran07/proteomics")` and change
+  `library()` calls to `library(proteomicsflow)`.
+* `example_data()` now writes to `example_project` by default.
+
+# proteomicsflow 0.2.0
 
 ## New options
 
@@ -32,7 +39,7 @@
 * The benchmark now covers 64 combinations (4 summarizations x 4 normalizations x
   4 tests/rules) and scores on/off calls.
 
-# sparcproteomics 0.1.0
+# proteomicsflow 0.1.0
 
 * First version: configurable species, groups, control, comparisons, imputation and
   statistics; DIA-NN, Spectronaut, MaxQuant, generic and annotated-workbook input;

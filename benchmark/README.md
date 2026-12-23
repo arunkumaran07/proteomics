@@ -1,6 +1,6 @@
 # Benchmark
 
-A check of `sparcproteomics` against real LC-MS data with known answers.
+A check of `proteomicsflow` against real LC-MS data with known answers.
 Results: [RESULTS.md](RESULTS.md).
 
 ## Dataset
